@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <a href="https://annoris.github.io/drop-rewards/">
-    <img src="https://img.shields.io/badge/%F0%9F%9A%80%20Live%20Demo-%E2%86%92%20annoris.github.io%2Fdrop-rewards-22C55E?style=for-the-badge&labelColor=0A0F0D" alt="Launch DROP Rewards" />
+  <a href="https://annorisfdez.github.io/drop-rewards/">
+    <img src="https://img.shields.io/badge/%F0%9F%9A%80%20Live%20Demo-%E2%86%92%20annorisfdez.github.io%2Fdrop-rewards-22C55E?style=for-the-badge&labelColor=0A0F0D" alt="Launch DROP Rewards" />
   </a>
 </p>
 
@@ -23,7 +23,7 @@
 ## Live Motion Preview
 
 <p align="center">
-  <a href="https://annoris.github.io/drop-rewards/">
+  <a href="https://annorisfdez.github.io/drop-rewards/">
     <img src="drop-rewards-demo.gif" alt="DROP Rewards animated walkthrough preview" width="100%" />
   </a>
 </p>
@@ -70,7 +70,7 @@
 ## Run Locally
 
 ```bash
-git clone https://github.com/annoris/drop-rewards.git
+git clone https://github.com/annorisfdez/drop-rewards.git
 cd drop-rewards
 node server.mjs
 ```
@@ -78,5 +78,5 @@ node server.mjs
 ---
 
 <p align="center">
-  <strong>DROP Rewards</strong> · <a href="https://github.com/annoris/drop-rewards">GitHub Repository</a> · <a href="https://annoris.github.io/drop-rewards/">Live Demo</a>
+  <strong>DROP Rewards</strong> · <a href="https://github.com/annorisfdez/drop-rewards">GitHub Repository</a> · <a href="https://annorisfdez.github.io/drop-rewards/">Live Demo</a>
 </p>
