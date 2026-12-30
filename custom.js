@@ -25,18 +25,15 @@ new MutationObserver(records=>{
 }).observe(document.body,{subtree:true,childList:true,characterData:true});
 const dialog=document.createElement('dialog');
 dialog.className='drop-dialog';dialog.setAttribute('aria-labelledby','drop-contact-title');
-dialog.innerHTML=`<button type="button" class="drop-dialog-close" aria-label="Cerrar">×</button><small>DROP / PARTNERSHIPS</small><h2 id="drop-contact-title">Lo próximo<br>empieza contigo.</h2><p>Cuéntanos qué tienes en mente.</p><form><label>Tu nombre<input name="name" autocomplete="name" required maxlength="120"></label><label>Tu email<input name="email" type="email" autocomplete="email" required maxlength="200"></label><label>Tu proyecto<textarea name="project" rows="3" required maxlength="2000"></textarea></label><button type="submit">Preparar solicitud ↗</button><p style="font-size:11px">Formulario de demostración: no se envía información.</p></form><p role="status" hidden></p>`;
+dialog.innerHTML=`<button type="button" class="drop-dialog-close" aria-label="Cerrar">×</button><small>DROP / PARTNERSHIPS</small><h2 id="drop-contact-title">Lo próximo<br>empieza contigo.</h2><p>Esta vista previa interactiva no recopila datos personales ni envía información externa.</p><button type="button" class="drop-dialog-ack">Entendido ↗</button><p role="status" hidden></p>`;
 document.body.append(dialog);
 document.addEventListener('click',event=>{
   const link=event.target.closest('[data-drop-contact]');
   if(!link)return;event.preventDefault();dialog.showModal();
 });
 dialog.querySelector('.drop-dialog-close').addEventListener('click',()=>dialog.close());
+dialog.querySelector('.drop-dialog-ack').addEventListener('click',()=>dialog.close());
 dialog.addEventListener('click',event=>{if(event.target===dialog){const rect=dialog.getBoundingClientRect();if(event.clientX<rect.left||event.clientX>rect.right||event.clientY<rect.top||event.clientY>rect.bottom)dialog.close();}});
-dialog.querySelector('form').addEventListener('submit',event=>{
-  event.preventDefault();const status=dialog.querySelector('[role=status]');status.hidden=false;
-  status.textContent='Solicitud preparada. Esta demostración no envía datos; el formulario está listo para conectarse a tu servicio de contacto.';
-});
 document.addEventListener('visibilitychange',()=>{
   if(document.hidden) window.__engineFx?.stop();else window.__engineFx?.start();
 });
