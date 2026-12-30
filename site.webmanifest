@@ -1,0 +1,16 @@
+{
+  "name": "DROP Rewards",
+  "short_name": "DROP",
+  "description": "Tu vida, tus recompensas.",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#000000",
+  "icons": [
+    {
+      "src": "/assets/icons/symbol.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
