@@ -4,7 +4,7 @@
   <h1>DROP Rewards — Interactive 3D Gaming Loyalty Experience</h1>
 
   <p>
-    <strong>An Astro-powered 3D loyalty platform landing experience (*"Tu vida, tus recompensas"*) combining Three.js floating coins &amp; cards, Draco geometry decoding, GSAP ScrollTrigger sequences, Swiper carousels, and JSON-driven Spanish localization.</strong>
+    <strong>An Astro-powered 3D loyalty platform landing experience (<em>"Tu vida, tus recompensas"</em>) combining Three.js floating coins &amp; cards, Draco geometry decoding, GSAP ScrollTrigger sequences, Swiper carousels, and JSON-driven Spanish localization.</strong>
   </p>
 
   <p>
